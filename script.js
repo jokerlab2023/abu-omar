@@ -98,7 +98,7 @@ quoteForm.addEventListener("submit", (event) => {
 
   const data = new FormData(quoteForm);
   const message = [
-    "السلام عليكم أبو عمر، أرغب بطلب تسعير أو معاينة.",
+    "السلام عليكم أبو عمر، أرغب بطلب تسعيرة أو معاينة لمشروع أثاث وديكورات خشبية فاخرة.",
     `الاسم: ${data.get("name")}`,
     `رقم الجوال: ${data.get("phone")}`,
     `المدينة: ${data.get("city")}`,

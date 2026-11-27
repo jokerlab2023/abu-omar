@@ -3,26 +3,30 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f8f6f1">
-  <meta name="description" content="أبو عمر لتجهيز الكافيهات والأثاث الخشبي الفاخر في أبها. تصميم وتنفيذ بارات القهوة والطاولات والديكورات مع الشحن والتركيب لجميع مناطق المملكة.">
-  <title>أبو عمر | تجهيز الكافيهات والأثاث الفاخر</title>
+  <meta name="theme-color" content="#FAF8F5">
+  <meta name="description" content="أبو عمر للأثاث والديكورات الخشبية الفاخرة في أبها. نصنع الأثاث المخصص ونتخصص في تجهيز الكافيهات والفيلات الفاخرة والديكورات الراقية في جميع أنحاء المملكة.">
+  <title>أبو عمر | أثاث وديكورات خشبية فاخرة</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Tajawal:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
       theme: {
         extend: {
-          fontFamily: { cairo: ['Cairo', 'sans-serif'] },
+          fontFamily: {
+            cairo: ['Cairo', 'sans-serif'],
+            tajawal: ['Tajawal', 'sans-serif']
+          },
           colors: {
-            walnut: { 950: '#241a14', 900: '#302119', 800: '#493326', 700: '#654832', 600: '#806044' },
-            cream: '#f8f6f1',
-            gold: '#c49a5a'
+            walnut: { 950: '#211710', 900: '#2C1E16', 800: '#4A3222', 700: '#634A37', 600: '#826B55' },
+            cream: '#FAF8F5',
+            gold: '#C59D5F'
           },
           boxShadow: {
-            soft: '0 20px 60px rgba(48, 33, 25, .08)',
-            card: '0 12px 35px rgba(48, 33, 25, .07)'
+            soft: '0 24px 70px rgba(44, 30, 22, .09)',
+            card: '0 14px 40px rgba(44, 30, 22, .07)',
+            gold: '0 18px 45px rgba(197, 157, 95, .18)'
           }
         }
       }
@@ -31,12 +35,13 @@
   <style>
     :root { color-scheme: light; }
     html { scroll-behavior: smooth; scroll-padding-top: 6rem; }
-    body { font-family: 'Cairo', sans-serif; }
-    ::selection { background: #d9c29d; color: #302119; }
-    .hero-image { background-image: linear-gradient(90deg, rgba(30, 21, 15, .12), rgba(30, 21, 15, .3)), url('https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=2000&q=85'); }
-    .reveal { opacity: 0; transform: translateY(22px); transition: opacity .65s ease, transform .65s ease; }
+    body { font-family: 'Cairo', sans-serif; background: #FAF8F5; }
+    h1, h2, h3 { font-family: 'Tajawal', sans-serif; line-height: 1.55 !important; }
+    p { line-height: 1.9 !important; }
+    ::selection { background: #e7d5b5; color: #2C1E16; }
+    .reveal { opacity: 0; transform: translateY(22px); transition: opacity .7s ease, transform .7s ease; }
     .reveal.is-visible { opacity: 1; transform: translateY(0); }
-    .filter-active { background: #302119; color: white; }
+    .filter-active { background: #2C1E16; color: #fff; }
     .modal-open { overflow: hidden; }
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
@@ -45,91 +50,98 @@
   </style>
 </head>
 <body class="bg-cream text-walnut-900 antialiased">
-  <header class="fixed inset-x-0 top-0 z-40 border-b border-walnut-900/5 bg-cream/95 backdrop-blur-md">
-    <nav class="mx-auto flex h-[76px] max-w-7xl items-center justify-between px-5 lg:px-8" aria-label="القائمة الرئيسية">
+  <header class="fixed inset-x-0 top-0 z-40 border-b border-walnut-900/10 bg-cream/85 shadow-sm backdrop-blur-xl">
+    <nav class="mx-auto flex h-[78px] max-w-7xl items-center justify-between px-5 lg:px-8" aria-label="القائمة الرئيسية">
       <a href="#الرئيسية" class="flex items-center gap-3" aria-label="أبو عمر - الرئيسية">
         <span class="grid h-11 w-11 place-items-center rounded-2xl bg-walnut-900 text-gold shadow-card">
-          <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 20V8l8-5 8 5v12M8 20v-7h8v7M3 20h18M8 8h.01M12 8h.01M16 8h.01"/></svg>
+          <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 20V8l8-5 8 5v12M8 20v-7h8v7M3 20h18M8 8h.01M12 8h.01M16 8h.01"/></svg>
         </span>
-        <span><span class="block text-base font-extrabold leading-tight">أبو عمر</span><span class="mt-1 block text-[10px] font-semibold tracking-wide text-walnut-600">تجهيز كافيهات وأثاث فاخر</span></span>
+        <span><span class="block font-tajawal text-lg font-extrabold leading-tight">أبو عمر</span><span class="mt-1 block text-[10px] font-semibold tracking-wide text-walnut-600">أثاث وديكورات خشبية فاخرة</span></span>
       </a>
       <div class="hidden items-center gap-7 text-sm font-bold text-walnut-700 lg:flex">
-        <a class="transition hover:text-gold" href="#الخدمات">خدماتنا</a>
-        <a class="transition hover:text-gold" href="#الأعمال">أعمالنا</a>
-        <a class="transition hover:text-gold" href="#الخطوات">كيف نعمل</a>
-        <a class="transition hover:text-gold" href="#آراء-العملاء">آراء العملاء</a>
-        <a class="transition hover:text-gold" href="#تواصل">تواصل معنا</a>
+        <a class="transition-colors duration-300 hover:text-gold" href="#الخدمات">خدماتنا</a>
+        <a class="transition-colors duration-300 hover:text-gold" href="#الأعمال">أعمالنا</a>
+        <a class="transition-colors duration-300 hover:text-gold" href="#الخطوات">رحلة العمل</a>
+        <a class="transition-colors duration-300 hover:text-gold" href="#آراء-العملاء">آراء العملاء</a>
+        <a class="transition-colors duration-300 hover:text-gold" href="#تواصل">تواصل معنا</a>
       </div>
-      <a href="https://wa.me/966566322105" target="_blank" rel="noopener noreferrer" class="hidden items-center gap-2 rounded-full bg-walnut-900 px-5 py-3 text-xs font-bold text-white transition hover:bg-walnut-700 sm:flex">
+      <a href="https://wa.me/966566322105" target="_blank" rel="noopener noreferrer" class="hidden items-center gap-2 rounded-full bg-walnut-900 px-5 py-3 text-xs font-bold text-white shadow-card transition duration-300 hover:-translate-y-0.5 hover:bg-walnut-800 sm:flex">
         <svg class="h-4 w-4 text-emerald-300" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.8 11.8 0 0 0 12.13 0C5.55 0 .2 5.34.2 11.92c0 2.1.55 4.15 1.6 5.96L.1 24l6.27-1.64a11.9 11.9 0 0 0 5.75 1.47h.01c6.57 0 11.92-5.35 11.92-11.93a11.85 11.85 0 0 0-3.53-8.42ZM12.13 21.8a9.9 9.9 0 0 1-5.04-1.38l-.36-.21-3.72.98.99-3.63-.23-.37a9.85 9.85 0 0 1-1.52-5.27c0-5.46 4.45-9.9 9.9-9.9a9.84 9.84 0 0 1 7 2.9 9.84 9.84 0 0 1 2.9 7c0 5.46-4.45 9.9-9.9 9.9Zm5.43-7.42c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.48-1.75-1.66-2.05-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.38-.03-.53-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37s-1.04 1.02-1.04 2.49 1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.22 1.36.19 1.87.12.57-.08 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.13-.27-.2-.57-.35Z"/></svg>
-        اطلب عبر واتساب
+        اطلب استشارة
       </a>
       <button id="menu-toggle" class="grid h-11 w-11 place-items-center rounded-xl border border-walnut-900/10 text-walnut-900 lg:hidden" aria-label="فتح القائمة" aria-expanded="false" aria-controls="mobile-menu">
         <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
       </button>
     </nav>
-    <div id="mobile-menu" class="hidden border-t border-walnut-900/5 bg-cream px-5 pb-5 pt-2 lg:hidden">
+    <div id="mobile-menu" class="hidden border-t border-walnut-900/10 bg-cream/95 px-5 pb-5 pt-2 shadow-card backdrop-blur-xl lg:hidden">
       <div class="mx-auto flex max-w-7xl flex-col text-sm font-bold text-walnut-800">
-        <a class="rounded-lg px-3 py-3 hover:bg-white" href="#الخدمات">خدماتنا</a>
-        <a class="rounded-lg px-3 py-3 hover:bg-white" href="#الأعمال">أعمالنا</a>
-        <a class="rounded-lg px-3 py-3 hover:bg-white" href="#الخطوات">كيف نعمل</a>
-        <a class="rounded-lg px-3 py-3 hover:bg-white" href="#آراء-العملاء">آراء العملاء</a>
-        <a class="rounded-lg px-3 py-3 hover:bg-white" href="https://wa.me/966566322105" target="_blank" rel="noopener noreferrer">اطلب عبر واتساب</a>
+        <a class="rounded-lg px-3 py-3 transition hover:bg-white" href="#الخدمات">خدماتنا</a>
+        <a class="rounded-lg px-3 py-3 transition hover:bg-white" href="#الأعمال">أعمالنا</a>
+        <a class="rounded-lg px-3 py-3 transition hover:bg-white" href="#الخطوات">رحلة العمل</a>
+        <a class="rounded-lg px-3 py-3 transition hover:bg-white" href="#آراء-العملاء">آراء العملاء</a>
+        <a class="rounded-lg px-3 py-3 transition hover:bg-white" href="https://wa.me/966566322105" target="_blank" rel="noopener noreferrer">تواصل عبر واتساب</a>
       </div>
     </div>
   </header>
 
   <main>
-    <section id="الرئيسية" class="relative flex min-h-[720px] items-center overflow-hidden bg-walnut-950 pt-[76px] sm:min-h-[780px]">
-      <div class="hero-image absolute inset-0 bg-cover bg-center"></div>
-      <div class="absolute inset-0 bg-gradient-to-l from-walnut-950/95 via-walnut-950/75 to-walnut-950/15"></div>
-      <div class="relative mx-auto w-full max-w-7xl px-5 py-24 lg:px-8">
-        <div class="max-w-2xl text-white">
-          <div class="mb-7 inline-flex items-center gap-2 rounded-full border border-gold/40 bg-walnut-950/40 px-4 py-2 text-xs font-bold text-[#f0d7aa] backdrop-blur">
-            <span class="h-2 w-2 rounded-full bg-gold"></span>
-            مقرنا أبها <span class="text-white/50">•</span> نخدم جميع مناطق المملكة
+    <section id="الرئيسية" class="relative overflow-hidden bg-walnut-950 pt-[78px]">
+      <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_15%_50%,rgba(197,157,95,0.12),transparent_48%)]"></div>
+      <div class="relative mx-auto grid min-h-[760px] max-w-7xl items-center gap-14 px-5 py-20 lg:grid-cols-2 lg:px-8 lg:py-24">
+        <div class="relative z-10 text-white">
+          <div class="mb-7 inline-flex items-center gap-2 rounded-full border border-gold/35 bg-white/[.04] px-4 py-2 text-xs font-bold text-[#e9d4b0] backdrop-blur">
+            <span class="h-2 w-2 rounded-full bg-gold shadow-[0_0_14px_rgba(197,157,95,.8)]"></span>
+            أبها <span class="text-white/40">•</span> نخدم جميع مناطق المملكة
           </div>
-          <h1 class="text-4xl font-extrabold leading-[1.4] sm:text-5xl lg:text-6xl">أبو عمر:<br><span class="text-[#e7c791]">تجهيز الكافيهات</span><br>وأثاث خشبي فاخر</h1>
-          <p class="mt-6 max-w-xl text-base leading-8 text-white/75 sm:text-lg">نصمم وننفذ بارات القهوة، جلسات الكافيهات، والديكورات الخشبية بإتقان يليق بمشروعك. مقرنا أبها، ونخدم جميع مناطق المملكة العربية السعودية.</p>
-          <div class="mt-9 flex flex-col gap-3 sm:flex-row">
-            <a href="#تواصل" class="inline-flex items-center justify-center gap-2 rounded-full bg-gold px-7 py-4 text-sm font-extrabold text-walnut-950 transition hover:-translate-y-1 hover:bg-[#d3b174]">
-              اطلب تصميمك الخاص <span aria-hidden="true">←</span>
-            </a>
-            <a href="#الأعمال" class="inline-flex items-center justify-center gap-2 rounded-full border border-white/35 px-7 py-4 text-sm font-bold text-white transition hover:border-white hover:bg-white/10">شاهد أعمال أبو عمر</a>
+          <h1 class="mb-6 max-w-2xl font-tajawal text-4xl font-extrabold leading-[1.55] sm:text-5xl lg:text-6xl">أبو عمر للأثاث والديكورات الخشبية <span class="text-gold">الفاخرة</span></h1>
+          <p class="mb-8 max-w-xl text-base leading-8 text-white/70 sm:text-lg">نصنع جميع أنواع الأثاث المخصص، ونتخصص في تجهيز الكافيهات والفيلات الفاخرة وكافة الديكورات الخشبية الراقية. مقرنا مدينة أبها، ونسعد باستقبال وتنفيذ طلباتكم في جميع أنحاء المملكة العربية السعودية.</p>
+          <div class="flex flex-col gap-3 sm:flex-row">
+            <a href="#تواصل" class="inline-flex items-center justify-center gap-2 rounded-full bg-gold px-7 py-4 text-sm font-extrabold text-walnut-950 shadow-gold transition duration-300 hover:-translate-y-1 hover:bg-[#d6b77f]">اطلب تسعيرة لمشروعك <span aria-hidden="true">←</span></a>
+            <a href="#الأعمال" class="inline-flex items-center justify-center gap-2 rounded-full border border-white/25 px-7 py-4 text-sm font-bold text-white transition duration-300 hover:border-gold/70 hover:bg-white/[.06]">استكشف أعمال أبو عمر</a>
           </div>
-          <div class="mt-12 flex flex-wrap items-center gap-x-8 gap-y-4 border-t border-white/15 pt-6 text-xs font-semibold text-white/70">
-            <span class="inline-flex items-center gap-2"><span class="text-gold">✦</span> تفصيل على ذوقك ومقاسك</span>
-            <span class="inline-flex items-center gap-2"><span class="text-gold">✦</span> شحن وتركيب لكل المملكة</span>
-            <span class="inline-flex items-center gap-2"><span class="text-gold">✦</span> إشراف مباشر من أبو عمر</span>
+          <div class="mt-12 flex flex-wrap items-center gap-x-7 gap-y-4 border-t border-white/10 pt-6 text-xs font-semibold text-white/60">
+            <span class="inline-flex items-center gap-2"><span class="text-gold">✦</span> تصميم حسب الطلب</span>
+            <span class="inline-flex items-center gap-2"><span class="text-gold">✦</span> أخشاب طبيعية مختارة</span>
+            <span class="inline-flex items-center gap-2"><span class="text-gold">✦</span> شحن وتركيب المملكة</span>
+          </div>
+        </div>
+        <div class="relative mx-auto w-full max-w-[590px] lg:max-w-none">
+          <div class="absolute -inset-4 rounded-[2rem] border border-gold/20"></div>
+          <div class="relative rounded-[1.65rem] border border-gold/35 bg-white/5 p-2.5 shadow-2xl">
+            <img class="aspect-[4/3] w-full rounded-[1.2rem] object-cover" src="https://images.unsplash.com/photo-1611269154421-4e27233ac5c7?auto=format&fit=crop&w=1200&q=85" alt="أثاث خشبي فاخر في مساحة عمل أنيقة" fetchpriority="high">
+          </div>
+          <div class="absolute -bottom-5 right-5 inline-flex items-center gap-3 rounded-2xl border border-gold/20 bg-cream px-5 py-3.5 text-xs font-extrabold text-walnut-900 shadow-soft sm:right-8 sm:px-6 sm:text-sm">
+            <span class="grid h-10 w-10 place-items-center rounded-full bg-[#efe6d7] text-gold" aria-hidden="true">✦</span>
+            <span>إتقان يدوي <span class="mx-1 text-gold">•</span> أخشاب طبيعية فاخرة</span>
           </div>
         </div>
       </div>
-      <a href="#الخدمات" aria-label="انتقل إلى الخدمات" class="absolute bottom-7 left-1/2 hidden -translate-x-1/2 animate-bounce text-white/70 sm:block"><svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>
+      <a href="#الخدمات" aria-label="انتقل إلى الخدمات" class="absolute bottom-7 left-1/2 hidden -translate-x-1/2 animate-bounce text-white/50 sm:block"><svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>
     </section>
 
     <section id="الخدمات" class="py-24 sm:py-28">
       <div class="mx-auto max-w-7xl px-5 lg:px-8">
         <div class="reveal mx-auto mb-14 max-w-2xl text-center">
-          <span class="text-xs font-extrabold tracking-widest text-gold">حرفتنا.. على مقاسك</span>
-          <h2 class="mt-3 text-3xl font-extrabold sm:text-4xl">خدمات نصنعها بإتقان</h2>
-          <p class="mt-4 leading-8 text-walnut-600">من تجهيز مشروعك التجاري إلى قطعة الأثاث الخاصة بمنزلك، نصنعها بعناية وعلى مقاس احتياجك.</p>
+          <span class="text-xs font-extrabold tracking-[.18em] text-gold">حرفة أصيلة.. بلمسة معاصرة</span>
+          <h2 class="mt-4 font-tajawal text-3xl font-extrabold sm:text-4xl">حلول خشبية مصممة حولك</h2>
+          <p class="mt-4 text-walnut-600">نعتني بالخامة والتفاصيل لنصنع مساحات وقطعاً تحمل طابعاً خاصاً وتدوم بجمالها.</p>
         </div>
         <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-          <article class="reveal group rounded-3xl border border-walnut-900/5 bg-white p-7 shadow-card transition duration-300 hover:-translate-y-2 hover:shadow-soft">
-            <span class="grid h-14 w-14 place-items-center rounded-2xl bg-[#f3eee6] text-walnut-800 transition group-hover:bg-walnut-900 group-hover:text-gold"><svg class="h-7 w-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 20V5h16v15M7 8h10M7 11h10M8 20v-5h8v5M3 20h18"/></svg></span>
-            <h3 class="mt-6 text-lg font-extrabold">تجهيز الكافيهات وبارات القهوة</h3><p class="mt-3 text-sm leading-7 text-walnut-600">كاونترات وبارات قهوة مصممة لتناسب هوية مشروعك ومساحة العمل.</p>
+          <article class="reveal group rounded-3xl border border-walnut-900/5 bg-white p-7 shadow-card transition duration-500 hover:-translate-y-2 hover:shadow-soft">
+            <span class="grid h-14 w-14 place-items-center rounded-2xl bg-[#f2ece3] text-walnut-800 transition duration-300 group-hover:bg-walnut-900 group-hover:text-gold"><svg class="h-7 w-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 20h18M5 20V8h14v12M8 8V5h8v3M8 12h8M8 15h8"/></svg></span>
+            <h3 class="mt-6 font-tajawal text-lg font-extrabold">تجهيز الكافيهات والمطاعم</h3><p class="mt-2 text-sm text-walnut-600">بارات القهوة المختصة، الكاونترات، والجلسات الخشبية بهوية متكاملة لمشروعك.</p>
           </article>
-          <article class="reveal group rounded-3xl border border-walnut-900/5 bg-white p-7 shadow-card transition duration-300 hover:-translate-y-2 hover:shadow-soft">
-            <span class="grid h-14 w-14 place-items-center rounded-2xl bg-[#f3eee6] text-walnut-800 transition group-hover:bg-walnut-900 group-hover:text-gold"><svg class="h-7 w-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 20h18M5 20V9l7-5 7 5v11M8 20v-6h8v6M9 10h.01M15 10h.01"/></svg></span>
-            <h3 class="mt-6 text-lg font-extrabold">طاولات وكراسي الكافيهات والمطاعم</h3><p class="mt-3 text-sm leading-7 text-walnut-600">طاولات وجلسات عملية ومتينة تضيف لمسة دافئة إلى ضيافة المكان.</p>
+          <article class="reveal group rounded-3xl border border-walnut-900/5 bg-white p-7 shadow-card transition duration-500 hover:-translate-y-2 hover:shadow-soft">
+            <span class="grid h-14 w-14 place-items-center rounded-2xl bg-[#f2ece3] text-walnut-800 transition duration-300 group-hover:bg-walnut-900 group-hover:text-gold"><svg class="h-7 w-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 20V6l8-3 8 3v14M7 20v-7h10v7M8 9h.01M12 9h.01M16 9h.01M3 20h18"/></svg></span>
+            <h3 class="mt-6 font-tajawal text-lg font-extrabold">تأثيث الفيلات والقصور الفاخرة</h3><p class="mt-2 text-sm text-walnut-600">غرف المعيشة والمجالس وغرف النوم بتصاميم خاصة تعكس ذوقك الرفيع.</p>
           </article>
-          <article class="reveal group rounded-3xl border border-walnut-900/5 bg-white p-7 shadow-card transition duration-300 hover:-translate-y-2 hover:shadow-soft">
-            <span class="grid h-14 w-14 place-items-center rounded-2xl bg-[#f3eee6] text-walnut-800 transition group-hover:bg-walnut-900 group-hover:text-gold"><svg class="h-7 w-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 20V4h12v16M16 8h4v12M7 7h6M7 10h6M7 13h6M7 16h6M14 20h7"/></svg></span>
-            <h3 class="mt-6 text-lg font-extrabold">الديكورات الخشبية والواجهات</h3><p class="mt-3 text-sm leading-7 text-walnut-600">واجهات وتفاصيل خشبية تنسجم مع هوية الكافيه أو المطعم.</p>
+          <article class="reveal group rounded-3xl border border-walnut-900/5 bg-white p-7 shadow-card transition duration-500 hover:-translate-y-2 hover:shadow-soft">
+            <span class="grid h-14 w-14 place-items-center rounded-2xl bg-[#f2ece3] text-walnut-800 transition duration-300 group-hover:bg-walnut-900 group-hover:text-gold"><svg class="h-7 w-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 20V4h16v16M7 7h10M7 11h10M7 15h10M7 20v-2h10v2"/></svg></span>
+            <h3 class="mt-6 font-tajawal text-lg font-extrabold">الديكورات الخشبية المعمارية</h3><p class="mt-2 text-sm text-walnut-600">تكسية الجدران والأسقف، الأبواب الفاخرة والواجهات بتفاصيل متقنة.</p>
           </article>
-          <article class="reveal group rounded-3xl border border-walnut-900/5 bg-white p-7 shadow-card transition duration-300 hover:-translate-y-2 hover:shadow-soft">
-            <span class="grid h-14 w-14 place-items-center rounded-2xl bg-[#f3eee6] text-walnut-800 transition group-hover:bg-walnut-900 group-hover:text-gold"><svg class="h-7 w-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20 7v5h-5M4 17v-5h5"/><path d="M5.5 9a7 7 0 0 1 11.9-2L20 12M4 12l2.6 5a7 7 0 0 0 11.9-2"/></svg></span>
-            <h3 class="mt-6 text-lg font-extrabold">تفصيل الأثاث المنزلي الخاص</h3><p class="mt-3 text-sm leading-7 text-walnut-600">قطع أثاث خشبي فاخر، مصممة حسب ذوقك ومقاسات منزلك.</p>
+          <article class="reveal group rounded-3xl border border-walnut-900/5 bg-white p-7 shadow-card transition duration-500 hover:-translate-y-2 hover:shadow-soft">
+            <span class="grid h-14 w-14 place-items-center rounded-2xl bg-[#f2ece3] text-walnut-800 transition duration-300 group-hover:bg-walnut-900 group-hover:text-gold"><svg class="h-7 w-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 20h18M5 20V9h14v11M8 9V5h8v4M8 13h8M8 16h8"/></svg></span>
+            <h3 class="mt-6 font-tajawal text-lg font-extrabold">تفصيل الأثاث الخشبي</h3><p class="mt-2 text-sm text-walnut-600">طاولات الطعام والمكتبات ووحدات التخزين والقطع الفنية الخاصة.</p>
           </article>
         </div>
       </div>
@@ -138,38 +150,38 @@
     <section id="الأعمال" class="bg-white py-24 sm:py-28">
       <div class="mx-auto max-w-7xl px-5 lg:px-8">
         <div class="reveal flex flex-col justify-between gap-6 sm:flex-row sm:items-end">
-          <div><span class="text-xs font-extrabold tracking-widest text-gold">من ورشتنا إلى مشروعك</span><h2 class="mt-3 text-3xl font-extrabold sm:text-4xl">أعمال الكافيهات والأثاث</h2><p class="mt-3 leading-7 text-walnut-600">نماذج تلهمك.. وكل تصميم قابل للتخصيص.</p></div>
+          <div><span class="text-xs font-extrabold tracking-[.18em] text-gold">مختارات من أعمالنا</span><h2 class="mt-4 font-tajawal text-3xl font-extrabold sm:text-4xl">تفاصيل تصنع الفرق</h2><p class="mt-3 text-walnut-600">من الفكرة إلى القطعة النهائية.. كل عمل يحمل بصمة صاحبه.</p></div>
           <div id="gallery-filters" class="flex flex-wrap gap-2" role="group" aria-label="تصفية الأعمال">
-            <button class="filter-active rounded-full px-5 py-2.5 text-xs font-bold transition" data-filter="all" aria-pressed="true">الكل</button>
-            <button class="rounded-full bg-cream px-5 py-2.5 text-xs font-bold text-walnut-700 transition hover:bg-walnut-900 hover:text-white" data-filter="bars" aria-pressed="false">بارات قهوة وكاونترات</button>
-            <button class="rounded-full bg-cream px-5 py-2.5 text-xs font-bold text-walnut-700 transition hover:bg-walnut-900 hover:text-white" data-filter="seating" aria-pressed="false">طاولات وجلسات كافيهات</button>
-            <button class="rounded-full bg-cream px-5 py-2.5 text-xs font-bold text-walnut-700 transition hover:bg-walnut-900 hover:text-white" data-filter="decor" aria-pressed="false">ديكورات وأثاث خاص</button>
+            <button class="filter-active rounded-full px-5 py-2.5 text-xs font-bold transition duration-300" data-filter="all" aria-pressed="true">الكل</button>
+            <button class="rounded-full bg-cream px-5 py-2.5 text-xs font-bold text-walnut-700 transition duration-300 hover:bg-walnut-900 hover:text-white" data-filter="cafes" aria-pressed="false">الكافيهات وبارات القهوة</button>
+            <button class="rounded-full bg-cream px-5 py-2.5 text-xs font-bold text-walnut-700 transition duration-300 hover:bg-walnut-900 hover:text-white" data-filter="villas" aria-pressed="false">الفيلات الفاخرة</button>
+            <button class="rounded-full bg-cream px-5 py-2.5 text-xs font-bold text-walnut-700 transition duration-300 hover:bg-walnut-900 hover:text-white" data-filter="decor" aria-pressed="false">الديكورات الخشبية</button>
           </div>
         </div>
         <div id="gallery-grid" class="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-          <button class="gallery-card reveal group overflow-hidden rounded-3xl bg-cream text-right shadow-card" data-category="bars" data-title="كاونتر قهوة بتفاصيل خشبية" data-wood="خشب الزان بتشطيب طبيعي" data-description="كاونتر استقبال وتحضير قهوة بتوزيع عملي وواجهة خشبية دافئة تناسب هوية الكافيه." data-image="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1200&q=85">
-            <span class="relative block aspect-[4/3] overflow-hidden"><img class="h-full w-full object-cover transition duration-700 group-hover:scale-105" src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=900&q=80" alt="داخل كافيه بتفاصيل خشبية وبار قهوة" loading="lazy"><span class="absolute inset-0 bg-gradient-to-t from-walnut-950/50 to-transparent opacity-0 transition group-hover:opacity-100"></span></span>
-            <span class="block p-5"><span class="text-[11px] font-bold text-gold">بارات قهوة وكاونترات</span><span class="mt-1 block text-base font-extrabold">كاونتر قهوة بتفاصيل خشبية</span></span>
+          <button class="gallery-card reveal group overflow-hidden rounded-3xl bg-cream text-right shadow-card transition duration-300 hover:-translate-y-1 hover:shadow-soft" data-category="cafes" data-title="بار قهوة بتفاصيل الجوز" data-wood="خشب الجوز الطبيعي" data-description="كاونتر استقبال وتحضير صُمم ليوائم هوية المقهى، مع سطح عملي وواجهة من الخشب الطبيعي." data-image="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1200&q=85">
+            <span class="relative block aspect-[4/3] overflow-hidden"><img class="h-full w-full object-cover transition duration-700 group-hover:scale-105" src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=900&q=80" alt="تصميم داخلي لكافيه مع بار قهوة" loading="lazy"><span class="absolute inset-0 bg-gradient-to-t from-walnut-950/50 to-transparent opacity-0 transition group-hover:opacity-100"></span></span>
+            <span class="block p-5"><span class="text-[11px] font-bold text-gold">كافيهات وبارات القهوة</span><span class="mt-1 block font-tajawal text-lg font-extrabold">بار قهوة بتفاصيل الجوز</span></span>
           </button>
-          <button class="gallery-card reveal group overflow-hidden rounded-3xl bg-cream text-right shadow-card" data-category="seating" data-title="جلسة كافيه بطاولات خشبية" data-wood="خشب البلوط الطبيعي" data-description="طاولات وجلسات كافيه مريحة بتصميم متناسق يلائم أجواء المكان ومساحته." data-image="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=1200&q=85">
-            <span class="relative block aspect-[4/3] overflow-hidden"><img class="h-full w-full object-cover transition duration-700 group-hover:scale-105" src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=900&q=80" alt="جلسات وطاولات داخل كافيه" loading="lazy"><span class="absolute inset-0 bg-gradient-to-t from-walnut-950/50 to-transparent opacity-0 transition group-hover:opacity-100"></span></span>
-            <span class="block p-5"><span class="text-[11px] font-bold text-gold">طاولات وجلسات كافيهات</span><span class="mt-1 block text-base font-extrabold">جلسة كافيه بطاولات خشبية</span></span>
+          <button class="gallery-card reveal group overflow-hidden rounded-3xl bg-cream text-right shadow-card transition duration-300 hover:-translate-y-1 hover:shadow-soft" data-category="cafes" data-title="جلسات كافيه بلمسة طبيعية" data-wood="خشب البلوط الطبيعي" data-description="طاولات وجلسات مريحة بتصميم متناسق، تمنح المكان دفئاً وتستوعب استخدامه اليومي." data-image="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=1200&q=85">
+            <span class="relative block aspect-[4/3] overflow-hidden"><img class="h-full w-full object-cover transition duration-700 group-hover:scale-105" src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=900&q=80" alt="جلسات خشبية داخل كافيه" loading="lazy"><span class="absolute inset-0 bg-gradient-to-t from-walnut-950/50 to-transparent opacity-0 transition group-hover:opacity-100"></span></span>
+            <span class="block p-5"><span class="text-[11px] font-bold text-gold">كافيهات وبارات القهوة</span><span class="mt-1 block font-tajawal text-lg font-extrabold">جلسات كافيه بلمسة طبيعية</span></span>
           </button>
-          <button class="gallery-card reveal group overflow-hidden rounded-3xl bg-cream text-right shadow-card" data-category="decor" data-title="واجهة كافيه بلمسات طبيعية" data-wood="خشب السنديان مع لمسات معدنية" data-description="واجهة دافئة وتفاصيل ديكورية تعكس شخصية المقهى وتمنح الزوار تجربة ترحيبية." data-image="https://images.unsplash.com/photo-1559925393-8be0ec4767c8?auto=format&fit=crop&w=1200&q=85">
-            <span class="relative block aspect-[4/3] overflow-hidden"><img class="h-full w-full object-cover transition duration-700 group-hover:scale-105" src="https://images.unsplash.com/photo-1559925393-8be0ec4767c8?auto=format&fit=crop&w=900&q=80" alt="واجهة وديكور كافيه بألوان خشبية" loading="lazy"><span class="absolute inset-0 bg-gradient-to-t from-walnut-950/50 to-transparent opacity-0 transition group-hover:opacity-100"></span></span>
-            <span class="block p-5"><span class="text-[11px] font-bold text-gold">ديكورات وأثاث خاص</span><span class="mt-1 block text-base font-extrabold">واجهة كافيه بلمسات طبيعية</span></span>
+          <button class="gallery-card reveal group overflow-hidden rounded-3xl bg-cream text-right shadow-card transition duration-300 hover:-translate-y-1 hover:shadow-soft" data-category="villas" data-title="مجلس فيلا بتصميم دافئ" data-wood="خشب السنديان الطبيعي" data-description="مساحة استقبال رحبة بتفاصيل خشبية هادئة وخامات مختارة لتكمل فخامة الفيلا." data-image="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=85">
+            <span class="relative block aspect-[4/3] overflow-hidden"><img class="h-full w-full object-cover transition duration-700 group-hover:scale-105" src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80" alt="مجلس فيلا فاخر بألوان طبيعية" loading="lazy"><span class="absolute inset-0 bg-gradient-to-t from-walnut-950/50 to-transparent opacity-0 transition group-hover:opacity-100"></span></span>
+            <span class="block p-5"><span class="text-[11px] font-bold text-gold">الفيلات الفاخرة</span><span class="mt-1 block font-tajawal text-lg font-extrabold">مجلس فيلا بتصميم دافئ</span></span>
           </button>
-          <button class="gallery-card reveal group overflow-hidden rounded-3xl bg-cream text-right shadow-card" data-category="bars" data-title="بار تحضير قهوة بتصميم عصري" data-wood="خشب الجوز الطبيعي" data-description="بار تحضير وتجهيز قهوة يجمع بين سطح عمل واسع وتخزين مدمج بملمس خشبي فاخر." data-image="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=1200&q=85">
-            <span class="relative block aspect-[4/3] overflow-hidden"><img class="h-full w-full object-cover transition duration-700 group-hover:scale-105" src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=900&q=80" alt="بار مقهى لتقديم القهوة" loading="lazy"><span class="absolute inset-0 bg-gradient-to-t from-walnut-950/50 to-transparent opacity-0 transition group-hover:opacity-100"></span></span>
-            <span class="block p-5"><span class="text-[11px] font-bold text-gold">بارات قهوة وكاونترات</span><span class="mt-1 block text-base font-extrabold">بار تحضير قهوة بتصميم عصري</span></span>
+          <button class="gallery-card reveal group overflow-hidden rounded-3xl bg-cream text-right shadow-card transition duration-300 hover:-translate-y-1 hover:shadow-soft" data-category="villas" data-title="غرفة نوم بتفصيل خاص" data-wood="خشب الزان بتشطيب مطفي" data-description="غرفة نوم متكاملة تجمع بين التخزين العملي والخطوط البسيطة والتشطيب الفاخر." data-image="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1200&q=85">
+            <span class="relative block aspect-[4/3] overflow-hidden"><img class="h-full w-full object-cover transition duration-700 group-hover:scale-105" src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=900&q=80" alt="غرفة نوم مفروشة بأثاث أنيق" loading="lazy"><span class="absolute inset-0 bg-gradient-to-t from-walnut-950/50 to-transparent opacity-0 transition group-hover:opacity-100"></span></span>
+            <span class="block p-5"><span class="text-[11px] font-bold text-gold">الفيلات الفاخرة</span><span class="mt-1 block font-tajawal text-lg font-extrabold">غرفة نوم بتفصيل خاص</span></span>
           </button>
-          <button class="gallery-card reveal group overflow-hidden rounded-3xl bg-cream text-right shadow-card" data-category="seating" data-title="طاولات وكراسي للمطاعم" data-wood="خشب الزان بتشطيب مقاوم للاستخدام اليومي" data-description="مجموعة طاولات وكراسي خشبية للمطاعم والكافيهات، بتصميم مريح ومتين للاستخدام المتكرر." data-image="https://images.unsplash.com/photo-1559305616-3f99cd43e353?auto=format&fit=crop&w=1200&q=85">
-            <span class="relative block aspect-[4/3] overflow-hidden"><img class="h-full w-full object-cover transition duration-700 group-hover:scale-105" src="https://images.unsplash.com/photo-1559305616-3f99cd43e353?auto=format&fit=crop&w=900&q=80" alt="طاولات وكراسي في مساحة كافيه" loading="lazy"><span class="absolute inset-0 bg-gradient-to-t from-walnut-950/50 to-transparent opacity-0 transition group-hover:opacity-100"></span></span>
-            <span class="block p-5"><span class="text-[11px] font-bold text-gold">طاولات وجلسات كافيهات</span><span class="mt-1 block text-base font-extrabold">طاولات وكراسي للمطاعم</span></span>
+          <button class="gallery-card reveal group overflow-hidden rounded-3xl bg-cream text-right shadow-card transition duration-300 hover:-translate-y-1 hover:shadow-soft" data-category="decor" data-title="جدار خشبي معماري" data-wood="قشرة سنديان طبيعية" data-description="تكسية جدارية بتوزيع هندسي أنيق، تضيف عمقاً بصرياً ودفئاً إلى المساحة." data-image="https://images.unsplash.com/photo-1600210492493-0946911123ea?auto=format&fit=crop&w=1200&q=85">
+            <span class="relative block aspect-[4/3] overflow-hidden"><img class="h-full w-full object-cover transition duration-700 group-hover:scale-105" src="https://images.unsplash.com/photo-1600210492493-0946911123ea?auto=format&fit=crop&w=900&q=80" alt="ديكور جدار خشبي في مساحة راقية" loading="lazy"><span class="absolute inset-0 bg-gradient-to-t from-walnut-950/50 to-transparent opacity-0 transition group-hover:opacity-100"></span></span>
+            <span class="block p-5"><span class="text-[11px] font-bold text-gold">الديكورات الخشبية</span><span class="mt-1 block font-tajawal text-lg font-extrabold">جدار خشبي معماري</span></span>
           </button>
-          <button class="gallery-card reveal group overflow-hidden rounded-3xl bg-cream text-right shadow-card" data-category="decor" data-title="جلسة داخلية بأثاث خشبي خاص" data-wood="خشب البلوط الطبيعي" data-description="جلسة داخلية بتفاصيل وأثاث خشبي متناسق صمم ليتكامل مع ديكور المكان." data-image="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1200&q=85">
-            <span class="relative block aspect-[4/3] overflow-hidden"><img class="h-full w-full object-cover transition duration-700 group-hover:scale-105" src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80" alt="تفاصيل قهوة وديكور داخلي دافئ" loading="lazy"><span class="absolute inset-0 bg-gradient-to-t from-walnut-950/50 to-transparent opacity-0 transition group-hover:opacity-100"></span></span>
-            <span class="block p-5"><span class="text-[11px] font-bold text-gold">ديكورات وأثاث خاص</span><span class="mt-1 block text-base font-extrabold">جلسة داخلية بأثاث خشبي خاص</span></span>
+          <button class="gallery-card reveal group overflow-hidden rounded-3xl bg-cream text-right shadow-card transition duration-300 hover:-translate-y-1 hover:shadow-soft" data-category="decor" data-title="واجهة خشبية بلمسة فاخرة" data-wood="خشب السنديان مع تشطيب طبيعي" data-description="تفاصيل واجهة وديكور صنعت لتمنح المدخل حضوراً راقياً وتنسجم مع الطابع المعماري." data-image="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1200&q=85">
+            <span class="relative block aspect-[4/3] overflow-hidden"><img class="h-full w-full object-cover transition duration-700 group-hover:scale-105" src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=900&q=80" alt="واجهة منزلية بتفاصيل خشبية راقية" loading="lazy"><span class="absolute inset-0 bg-gradient-to-t from-walnut-950/50 to-transparent opacity-0 transition group-hover:opacity-100"></span></span>
+            <span class="block p-5"><span class="text-[11px] font-bold text-gold">الديكورات الخشبية</span><span class="mt-1 block font-tajawal text-lg font-extrabold">واجهة خشبية بلمسة فاخرة</span></span>
           </button>
         </div>
       </div>
@@ -177,91 +189,92 @@
 
     <section id="الخطوات" class="py-24 sm:py-28">
       <div class="mx-auto max-w-7xl px-5 lg:px-8">
-        <div class="reveal mx-auto mb-14 max-w-2xl text-center"><span class="text-xs font-extrabold tracking-widest text-gold">خطوة بخطوة.. بكل وضوح</span><h2 class="mt-3 text-3xl font-extrabold sm:text-4xl">خطوات العمل مع أبو عمر</h2><p class="mt-4 leading-8 text-walnut-600">رحلة سهلة تبدأ بفكرتك وتنتهي بقطعة جاهزة في منزلك.</p></div>
+        <div class="reveal mx-auto mb-14 max-w-2xl text-center"><span class="text-xs font-extrabold tracking-[.18em] text-gold">من التصور إلى التسليم</span><h2 class="mt-4 font-tajawal text-3xl font-extrabold sm:text-4xl">رحلة تنفيذ واضحة ومريحة</h2><p class="mt-4 text-walnut-600">نرافق مشروعك في كل مرحلة، باهتمام شخصي وتواصل مباشر.</p></div>
         <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
-          <article class="reveal relative text-center"><span class="mx-auto grid h-16 w-16 place-items-center rounded-full border border-gold/40 bg-white text-2xl font-extrabold text-walnut-800 shadow-card">١</span><h3 class="mt-5 text-base font-extrabold">المعاينة والمقاسات</h3><p class="mt-2 text-sm leading-7 text-walnut-600">نرفع المقاسات أو نستقبل مخططاتك وصور المساحة.</p></article>
-          <article class="reveal relative text-center"><span class="mx-auto grid h-16 w-16 place-items-center rounded-full border border-gold/40 bg-white text-2xl font-extrabold text-walnut-800 shadow-card">٢</span><h3 class="mt-5 text-base font-extrabold">التصميم واختيار الخشب</h3><p class="mt-2 text-sm leading-7 text-walnut-600">نتفق على الشكل والتفاصيل ونوع الخشب المناسب.</p></article>
-          <article class="reveal relative text-center"><span class="mx-auto grid h-16 w-16 place-items-center rounded-full border border-gold/40 bg-white text-2xl font-extrabold text-walnut-800 shadow-card">٣</span><h3 class="mt-5 text-base font-extrabold">التصنيع في أبها</h3><p class="mt-2 text-sm leading-7 text-walnut-600">تنفيذ دقيق في ورشة أبو عمر مع متابعة كل تفصيلة.</p></article>
-          <article class="reveal relative text-center"><span class="mx-auto grid h-16 w-16 place-items-center rounded-full border border-gold/40 bg-white text-2xl font-extrabold text-walnut-800 shadow-card">٤</span><h3 class="mt-5 text-base font-extrabold">التوصيل والتركيب</h3><p class="mt-2 text-sm leading-7 text-walnut-600">شحن آمن وتركيب في مدن المملكة، مع ضمان على العمل.</p></article>
+          <article class="reveal text-center"><span class="mx-auto grid h-16 w-16 place-items-center rounded-full border border-gold/40 bg-white font-tajawal text-2xl font-extrabold text-walnut-800 shadow-card">١</span><h3 class="mt-5 font-tajawal text-lg font-extrabold">المعاينة واستلام المخططات</h3><p class="mt-2 text-sm text-walnut-600">نعاين الموقع أو نستقبل المخططات والمقاسات والصور.</p></article>
+          <article class="reveal text-center"><span class="mx-auto grid h-16 w-16 place-items-center rounded-full border border-gold/40 bg-white font-tajawal text-2xl font-extrabold text-walnut-800 shadow-card">٢</span><h3 class="mt-5 font-tajawal text-lg font-extrabold">التصميم واختيار الخامات</h3><p class="mt-2 text-sm text-walnut-600">نحدد التفاصيل والتشطيبات ونوع الخشب المناسب للمشروع.</p></article>
+          <article class="reveal text-center"><span class="mx-auto grid h-16 w-16 place-items-center rounded-full border border-gold/40 bg-white font-tajawal text-2xl font-extrabold text-walnut-800 shadow-card">٣</span><h3 class="mt-5 font-tajawal text-lg font-extrabold">التصنيع بإشراف مباشر</h3><p class="mt-2 text-sm text-walnut-600">تنفيذ متقن في ورشة أبو عمر بمدينة أبها، مع متابعة التفاصيل.</p></article>
+          <article class="reveal text-center"><span class="mx-auto grid h-16 w-16 place-items-center rounded-full border border-gold/40 bg-white font-tajawal text-2xl font-extrabold text-walnut-800 shadow-card">٤</span><h3 class="mt-5 font-tajawal text-lg font-extrabold">الشحن والتركيب</h3><p class="mt-2 text-sm text-walnut-600">تغليف آمن وتوصيل وتركيب في جميع مدن المملكة.</p></article>
         </div>
       </div>
     </section>
 
     <section id="آراء-العملاء" class="bg-walnut-900 py-24 text-white sm:py-28">
       <div class="mx-auto max-w-7xl px-5 lg:px-8">
-        <div class="reveal mx-auto mb-14 max-w-2xl text-center"><span class="text-xs font-extrabold tracking-widest text-gold">كلام يفرحنا</span><h2 class="mt-3 text-3xl font-extrabold sm:text-4xl">آراء عملائنا</h2><p class="mt-4 leading-8 text-white/60">ثقتكم هي أجمل شهادة على جودة شغلنا.</p></div>
+        <div class="reveal mx-auto mb-14 max-w-2xl text-center"><span class="text-xs font-extrabold tracking-[.18em] text-gold">ثقة نعتز بها</span><h2 class="mt-4 font-tajawal text-3xl font-extrabold sm:text-4xl">قالوا عن تجربتهم</h2><p class="mt-4 text-white/60">نصنع التفاصيل، وتبقى التجربة أجمل حكاية.</p></div>
         <div class="grid gap-5 lg:grid-cols-3">
-          <article class="reveal rounded-3xl border border-white/10 bg-white/[.06] p-7"><div class="text-lg tracking-[.2em] text-gold" aria-label="5 من 5">★★★★★</div><p class="mt-5 leading-8 text-white/80">"أبو عمر جهز لنا بار القهوة والكاونتر على هوية الكافيه تماماً. التشطيب مرتب والتعامل معه من البداية كان مريحاً."</p><div class="mt-7 flex items-center gap-3 border-t border-white/10 pt-5"><span class="grid h-11 w-11 place-items-center rounded-full bg-gold/20 font-bold text-[#f0d7aa]">ع</span><span><span class="block text-sm font-bold">صاحب كافيه</span><span class="text-xs text-white/50">أبها</span></span></div></article>
-          <article class="reveal rounded-3xl border border-white/10 bg-white/[.06] p-7"><div class="text-lg tracking-[.2em] text-gold" aria-label="5 من 5">★★★★★</div><p class="mt-5 leading-8 text-white/80">"الطاولات والجلسات الخشبية وصلت للرياض بتغليف ممتاز، والتركيب كان في الموعد. جودة الخشب والتفاصيل فاقت توقعاتنا."</p><div class="mt-7 flex items-center gap-3 border-t border-white/10 pt-5"><span class="grid h-11 w-11 place-items-center rounded-full bg-gold/20 font-bold text-[#f0d7aa]">ر</span><span><span class="block text-sm font-bold">عميل كافيه</span><span class="text-xs text-white/50">الرياض</span></span></div></article>
-          <article class="reveal rounded-3xl border border-white/10 bg-white/[.06] p-7"><div class="text-lg tracking-[.2em] text-gold" aria-label="5 من 5">★★★★★</div><p class="mt-5 leading-8 text-white/80">"فصّل لنا أبو عمر الأثاث والديكور الخشبي للمقهى، ووصل الطلب إلى جدة بأمان. التركيب متقن والتواصل كان واضحاً حتى التسليم."</p><div class="mt-7 flex items-center gap-3 border-t border-white/10 pt-5"><span class="grid h-11 w-11 place-items-center rounded-full bg-gold/20 font-bold text-[#f0d7aa]">م</span><span><span class="block text-sm font-bold">صاحب مقهى</span><span class="text-xs text-white/50">جدة</span></span></div></article>
+          <article class="reveal rounded-3xl border border-white/10 bg-white/[.06] p-7 transition duration-300 hover:bg-white/[.09]"><div class="text-lg tracking-[.2em] text-gold" aria-label="5 من 5">★★★★★</div><p class="mt-5 text-white/80">"تأثيث الفيلا جاء متناسقاً وفخماً كما تخيلناه. أبو عمر اهتم بالمقاسات والخامات وتابع أدق تفاصيل التنفيذ."</p><div class="mt-7 flex items-center gap-3 border-t border-white/10 pt-5"><span class="grid h-11 w-11 place-items-center rounded-full bg-gold/20 font-bold text-[#ead5b2]">ف</span><span><span class="block text-sm font-bold">مالك فيلا</span><span class="text-xs text-white/50">أبها</span></span></div></article>
+          <article class="reveal rounded-3xl border border-white/10 bg-white/[.06] p-7 transition duration-300 hover:bg-white/[.09]"><div class="text-lg tracking-[.2em] text-gold" aria-label="5 من 5">★★★★★</div><p class="mt-5 text-white/80">"الكاونتر والجلسات الخشبية أعطت الكافيه هويته. التشطيب نظيف والتغليف والشحن إلى الرياض كانا ممتازين."</p><div class="mt-7 flex items-center gap-3 border-t border-white/10 pt-5"><span class="grid h-11 w-11 place-items-center rounded-full bg-gold/20 font-bold text-[#ead5b2]">ع</span><span><span class="block text-sm font-bold">صاحب كافيه</span><span class="text-xs text-white/50">الرياض</span></span></div></article>
+          <article class="reveal rounded-3xl border border-white/10 bg-white/[.06] p-7 transition duration-300 hover:bg-white/[.09]"><div class="text-lg tracking-[.2em] text-gold" aria-label="5 من 5">★★★★★</div><p class="mt-5 text-white/80">"طلبنا مجلساً وديكورات خشبية خاصة، ووصلت إلى جدة بعناية. التركيب مرتب والالتزام بالمواعيد محل تقدير."</p><div class="mt-7 flex items-center gap-3 border-t border-white/10 pt-5"><span class="grid h-11 w-11 place-items-center rounded-full bg-gold/20 font-bold text-[#ead5b2]">م</span><span><span class="block text-sm font-bold">مالك فيلا</span><span class="text-xs text-white/50">جدة</span></span></div></article>
         </div>
-        <p class="mt-5 text-center text-[11px] text-white/40">آراء توضيحية قابلة للاستبدال بآراء العملاء الفعلية.</p>
+        <p class="mt-5 text-center text-[11px] text-white/40">نماذج توضيحية قابلة للاستبدال بآراء العملاء الفعلية.</p>
       </div>
     </section>
 
     <section id="المميزات" class="py-24 sm:py-28">
       <div class="mx-auto grid max-w-7xl gap-12 px-5 lg:grid-cols-2 lg:items-center lg:px-8">
         <div class="reveal relative">
-          <img class="aspect-[4/3] w-full rounded-[2rem] object-cover shadow-soft" src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1100&q=85" alt="أثاث خشبي طبيعي بتفاصيل متقنة" loading="lazy">
-          <div class="absolute -bottom-5 right-5 rounded-2xl bg-white px-5 py-4 shadow-soft sm:right-8"><span class="block text-2xl font-extrabold text-walnut-900">أبها</span><span class="text-xs font-semibold text-walnut-600">ومنها إلى كل المملكة</span></div>
+          <img class="aspect-[4/3] w-full rounded-[2rem] object-cover shadow-soft" src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1100&q=85" alt="تفاصيل أثاث وديكور خشبي فاخر" loading="lazy">
+          <div class="absolute -bottom-5 right-5 rounded-2xl border border-gold/20 bg-white px-5 py-4 shadow-soft sm:right-8"><span class="block font-tajawal text-2xl font-extrabold text-walnut-900">أبها</span><span class="text-xs font-semibold text-walnut-600">خبرة محلية.. وخدمة لكل المملكة</span></div>
         </div>
         <div class="reveal">
-          <span class="text-xs font-extrabold tracking-widest text-gold">لماذا تختارنا؟</span><h2 class="mt-3 text-3xl font-extrabold leading-relaxed sm:text-4xl">حرفة أصيلة.. واهتمام بكل تفصيلة</h2>          <p class="mt-4 leading-8 text-walnut-600">نؤمن أن تجهيز الكافيه المميز يبدأ من خامة جيدة وينتهي بتجربة متكاملة. لذلك نرافقك في كل خطوة ونقدم لك عملاً يليق بمشروعك وبيتك.</p>
+          <span class="text-xs font-extrabold tracking-[.18em] text-gold">لماذا أبو عمر؟</span><h2 class="mt-4 font-tajawal text-3xl font-extrabold sm:text-4xl">ذوق رفيع.. وعناية بكل تفصيلة</h2>
+          <p class="mt-4 text-walnut-600">من اختيار الخشب إلى لمسات التشطيب الأخيرة، نعمل على تقديم تجربة متكاملة ونتيجة تليق بمساحتك.</p>
           <ul class="mt-7 space-y-5">
-            <li class="flex gap-4"><span class="mt-1 grid h-8 w-8 shrink-0 place-items-center rounded-full bg-[#efe6d7] text-walnut-800">✓</span><span><strong class="block text-sm font-extrabold">أخشاب طبيعية مختارة</strong><span class="mt-1 block text-sm leading-6 text-walnut-600">مثل الزان والسنديان، مع خيارات تناسب الاستخدام والميزانية.</span></span></li>
-            <li class="flex gap-4"><span class="mt-1 grid h-8 w-8 shrink-0 place-items-center rounded-full bg-[#efe6d7] text-walnut-800">✓</span><span><strong class="block text-sm font-extrabold">إشراف مباشر من أبو عمر</strong><span class="mt-1 block text-sm leading-6 text-walnut-600">اهتمام شخصي بالتفاصيل ومتابعة التنفيذ من البداية للنهاية.</span></span></li>
-            <li class="flex gap-4"><span class="mt-1 grid h-8 w-8 shrink-0 place-items-center rounded-full bg-[#efe6d7] text-walnut-800">✓</span><span><strong class="block text-sm font-extrabold">شحن آمن وتركيب في المملكة</strong><span class="mt-1 block text-sm leading-6 text-walnut-600">نرتب وصول قطعتك بعناية إلى مدينتك، مع خدمة التركيب.</span></span></li>
-            <li class="flex gap-4"><span class="mt-1 grid h-8 w-8 shrink-0 place-items-center rounded-full bg-[#efe6d7] text-walnut-800">✓</span><span><strong class="block text-sm font-extrabold">ضمان على العمل</strong><span class="mt-1 block text-sm leading-6 text-walnut-600">نحرص على جودة التنفيذ ونوضح لك تفاصيل الضمان قبل الطلب.</span></span></li>
+            <li class="flex gap-4"><span class="mt-1 grid h-8 w-8 shrink-0 place-items-center rounded-full bg-[#efe6d7] text-walnut-800">✓</span><span><strong class="block text-sm font-extrabold">خامات طبيعية مختارة بعناية</strong><span class="mt-1 block text-sm text-walnut-600">خيارات من الزان والسنديان والجوز، بتشطيبات تناسب طبيعة الاستخدام.</span></span></li>
+            <li class="flex gap-4"><span class="mt-1 grid h-8 w-8 shrink-0 place-items-center rounded-full bg-[#efe6d7] text-walnut-800">✓</span><span><strong class="block text-sm font-extrabold">تصميم مخصص لكل مساحة</strong><span class="mt-1 block text-sm text-walnut-600">أثاث وديكورات مصممة لتعبر عن ذوقك وهوية مشروعك.</span></span></li>
+            <li class="flex gap-4"><span class="mt-1 grid h-8 w-8 shrink-0 place-items-center rounded-full bg-[#efe6d7] text-walnut-800">✓</span><span><strong class="block text-sm font-extrabold">إشراف مباشر من أبو عمر</strong><span class="mt-1 block text-sm text-walnut-600">تواصل ومتابعة واضحة من مرحلة الفكرة حتى التسليم.</span></span></li>
+            <li class="flex gap-4"><span class="mt-1 grid h-8 w-8 shrink-0 place-items-center rounded-full bg-[#efe6d7] text-walnut-800">✓</span><span><strong class="block text-sm font-extrabold">شحن آمن وتركيب وضمان</strong><span class="mt-1 block text-sm text-walnut-600">نخدم جميع مناطق المملكة ونوضح تفاصيل الضمان قبل التنفيذ.</span></span></li>
           </ul>
         </div>
       </div>
     </section>
 
-    <section id="تواصل" class="bg-[#eee9df] py-24 sm:py-28">
+    <section id="تواصل" class="bg-[#F1ECE4] py-24 sm:py-28">
       <div class="mx-auto grid max-w-7xl gap-12 px-5 lg:grid-cols-[.8fr_1.2fr] lg:px-8">
         <div class="reveal">
-          <span class="text-xs font-extrabold tracking-widest text-gold">فكرتك تبدأ هنا</span><h2 class="mt-3 text-3xl font-extrabold leading-relaxed sm:text-4xl">خلّنا نصنع لك شيئاً مميزاً</h2>
-          <p class="mt-4 leading-8 text-walnut-600">أرسل تفاصيل طلبك أو اطلب معاينة وتسعيراً مبدئياً. أبو عمر يتواصل معك لمناقشة الفكرة والخطوات القادمة.</p>
+          <span class="text-xs font-extrabold tracking-[.18em] text-gold">ابدأ مشروعك معنا</span><h2 class="mt-4 font-tajawal text-3xl font-extrabold sm:text-4xl">مساحتك تستحق تفصيلاً خاصاً</h2>
+          <p class="mt-4 text-walnut-600">شاركنا فكرتك واطلب تسعيرة أو معاينة. نناقش احتياجك ونساعدك في اختيار التصميم والخامة المناسبة.</p>
           <div class="mt-8 space-y-4 text-sm font-semibold text-walnut-800">
-            <p class="flex items-center gap-3"><span class="grid h-10 w-10 place-items-center rounded-xl bg-white text-gold">⌖</span> أبها، المملكة العربية السعودية</p>
-            <p class="flex items-center gap-3"><span class="grid h-10 w-10 place-items-center rounded-xl bg-white text-gold">↗</span> نستقبل وننفذ الطلبات في جميع مناطق المملكة</p>
+            <p class="flex items-center gap-3"><span class="grid h-10 w-10 place-items-center rounded-xl bg-white text-gold">⌖</span> مقرنا مدينة أبها</p>
+            <p class="flex items-center gap-3"><span class="grid h-10 w-10 place-items-center rounded-xl bg-white text-gold">↗</span> نستقبل وننفذ الطلبات في كافة أنحاء المملكة</p>
             <p class="flex items-center gap-3"><span class="grid h-10 w-10 place-items-center rounded-xl bg-white text-gold">◷</span> السبت – الخميس، ٩ صباحاً – ٩ مساءً</p>
           </div>
         </div>
-        <form id="quote-form" class="reveal rounded-3xl bg-white p-6 shadow-soft sm:p-9">
+        <form id="quote-form" class="reveal rounded-3xl border border-walnut-900/5 bg-white p-6 shadow-soft sm:p-9">
           <div class="grid gap-5 sm:grid-cols-2">
-            <label class="text-xs font-bold text-walnut-800">الاسم <span class="text-red-600">*</span><input name="name" required autocomplete="name" class="mt-2 w-full rounded-xl border border-walnut-900/10 bg-cream/60 px-4 py-3.5 text-sm outline-none transition placeholder:text-walnut-400 focus:border-gold focus:ring-2 focus:ring-gold/20" placeholder="الاسم الكريم"></label>
-            <label class="text-xs font-bold text-walnut-800">رقم الجوال <span class="text-red-600">*</span><input name="phone" type="tel" required autocomplete="tel" inputmode="tel" class="mt-2 w-full rounded-xl border border-walnut-900/10 bg-cream/60 px-4 py-3.5 text-sm outline-none transition placeholder:text-walnut-400 focus:border-gold focus:ring-2 focus:ring-gold/20" placeholder="05xxxxxxxx"></label>
-            <label class="text-xs font-bold text-walnut-800">المدينة <span class="text-red-600">*</span><input name="city" required autocomplete="address-level2" class="mt-2 w-full rounded-xl border border-walnut-900/10 bg-cream/60 px-4 py-3.5 text-sm outline-none transition placeholder:text-walnut-400 focus:border-gold focus:ring-2 focus:ring-gold/20" placeholder="مثال: أبها"></label>
-            <label class="text-xs font-bold text-walnut-800">نوع المشروع <span class="text-red-600">*</span><select name="project" required class="mt-2 w-full rounded-xl border border-walnut-900/10 bg-cream/60 px-4 py-3.5 text-sm text-walnut-800 outline-none transition focus:border-gold focus:ring-2 focus:ring-gold/20"><option value="" disabled selected>اختر نوع المشروع</option><option>تجهيز كافيه وبار قهوة</option><option>طاولات وجلسات كافيهات ومطاعم</option><option>ديكورات خشبية وواجهات</option><option>أثاث منزلي خاص</option><option>مشروع آخر</option></select></label>
-            <label class="text-xs font-bold text-walnut-800 sm:col-span-2">تفاصيل المقاسات أو الفكرة<textarea name="details" rows="4" class="mt-2 w-full resize-y rounded-xl border border-walnut-900/10 bg-cream/60 px-4 py-3.5 text-sm outline-none transition placeholder:text-walnut-400 focus:border-gold focus:ring-2 focus:ring-gold/20" placeholder="اكتب ما لديك من مقاسات أو تفاصيل، ويمكنك ذكر ميزانيتك التقريبية..."></textarea></label>
+            <label class="text-xs font-bold text-walnut-800">الاسم <span class="text-red-600">*</span><input name="name" required autocomplete="name" class="mt-2 w-full rounded-xl border border-walnut-900/10 bg-cream px-4 py-3.5 text-sm outline-none transition placeholder:text-stone-400 focus:border-gold focus:ring-2 focus:ring-gold/20" placeholder="اكتب اسمك الكامل (مثال: عبدالله القحطاني)"></label>
+            <label class="text-xs font-bold text-walnut-800">رقم الجوال <span class="text-red-600">*</span><input name="phone" type="tel" required autocomplete="tel" inputmode="tel" class="mt-2 w-full rounded-xl border border-walnut-900/10 bg-cream px-4 py-3.5 text-sm outline-none transition placeholder:text-stone-400 focus:border-gold focus:ring-2 focus:ring-gold/20" placeholder="أدخل رقم الجوال للتواصل عبر واتساب (مثال: 05XXXXXXXX)"></label>
+            <label class="text-xs font-bold text-walnut-800">المدينة <span class="text-red-600">*</span><input name="city" required autocomplete="address-level2" class="mt-2 w-full rounded-xl border border-walnut-900/10 bg-cream px-4 py-3.5 text-sm outline-none transition placeholder:text-stone-400 focus:border-gold focus:ring-2 focus:ring-gold/20" placeholder="اكتب مدينتك (مثال: أبها، الرياض، جدة، الدمام...)"></label>
+            <label class="text-xs font-bold text-walnut-800">نوع المشروع <span class="text-red-600">*</span><select name="project" required class="mt-2 w-full rounded-xl border border-walnut-900/10 bg-cream px-4 py-3.5 text-sm text-walnut-800 outline-none transition invalid:text-stone-400 focus:border-gold focus:ring-2 focus:ring-gold/20"><option value="" disabled selected>اختر نوع المشروع (تجهيز كافيه، فيلا فاخرة، ديكورات خشبية، أثاث مخصص)</option><option>كافيه وتجهيز مطاعم</option><option>فيلا فاخرة</option><option>ديكورات خشبية</option><option>أثاث مخصص</option><option>مشروع آخر</option></select></label>
+            <label class="text-xs font-bold text-walnut-800 sm:col-span-2">تفاصيل المشروع أو الفكرة<textarea name="details" rows="4" class="mt-2 w-full resize-y rounded-xl border border-walnut-900/10 bg-cream px-4 py-3.5 text-sm outline-none transition placeholder:text-stone-400 focus:border-gold focus:ring-2 focus:ring-gold/20" placeholder="صف فكرة مشروعك، القطع المطلوبة، المقاسات التقريبية، أو نوع الخشب المفضل..."></textarea></label>
           </div>
-          <button type="submit" class="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-full bg-walnut-900 px-6 py-4 text-sm font-extrabold text-white transition hover:bg-walnut-700 sm:w-auto">إرسال الطلب عبر واتساب <span aria-hidden="true">←</span></button>
-          <p id="form-status" class="mt-4 hidden text-sm font-semibold leading-7" role="status" aria-live="polite"></p>
-          <p class="mt-4 text-[11px] leading-5 text-walnut-500">ستُفتح محادثة واتساب مباشرة مع أبو عمر برسالة جاهزة لمراجعتها وإرسالها.</p>
+          <button type="submit" class="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-full bg-walnut-900 px-6 py-4 text-sm font-extrabold text-white shadow-card transition duration-300 hover:-translate-y-0.5 hover:bg-walnut-800 sm:w-auto">أرسل طلب التسعيرة عبر واتساب <span aria-hidden="true">←</span></button>
+          <p id="form-status" class="mt-4 hidden text-sm font-semibold" role="status" aria-live="polite"></p>
+          <p class="mt-4 text-[11px] text-walnut-600">ستفتح محادثة واتساب مباشرة برسالة جاهزة لمراجعتها وإرسالها.</p>
         </form>
       </div>
     </section>
   </main>
 
-  <footer class="bg-walnut-950 py-10 text-white">
-    <div class="mx-auto flex max-w-7xl flex-col gap-7 px-5 sm:flex-row sm:items-center sm:justify-between lg:px-8">
-      <a href="#الرئيسية" class="flex items-center gap-3"><span class="grid h-11 w-11 place-items-center rounded-2xl bg-white/10 text-gold"><svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 20V8l8-5 8 5v12M8 20v-7h8v7M3 20h18"/></svg></span><span><strong class="block text-sm font-extrabold">أبو عمر</strong><span class="text-xs text-white/55">تجهيز كافيهات وأثاث فاخر</span></span></a>
-      <p class="text-sm leading-7 text-white/60">أبها - نخدم جميع مناطق المملكة<br>المملكة العربية السعودية</p>
-      <div class="text-sm leading-7 text-white/60"><p>السبت – الخميس | ٩ صباحاً – ٩ مساءً</p><p>واتساب: <a class="font-bold text-white transition hover:text-gold" href="https://wa.me/966566322105" target="_blank" rel="noopener noreferrer" dir="ltr">+966 56 632 2105</a></p></div>
+  <footer class="bg-walnut-950 py-12 text-white">
+    <div class="mx-auto flex max-w-7xl flex-col gap-8 px-5 sm:flex-row sm:items-center sm:justify-between lg:px-8">
+      <a href="#الرئيسية" class="flex items-center gap-3"><span class="grid h-11 w-11 place-items-center rounded-2xl bg-white/10 text-gold"><svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 20V8l8-5 8 5v12M8 20v-7h8v7M3 20h18"/></svg></span><span><strong class="block font-tajawal text-lg font-extrabold">أبو عمر</strong><span class="text-xs text-white/55">أثاث وديكورات خشبية فاخرة</span></span></a>
+      <p class="text-sm text-white/60">مقرنا مدينة أبها<br>نسعد بخدمتكم في جميع مناطق المملكة</p>
+      <div class="text-sm text-white/60"><p>السبت – الخميس | ٩ صباحاً – ٩ مساءً</p><p>واتساب: <a class="font-bold text-white transition hover:text-gold" href="https://wa.me/966566322105" target="_blank" rel="noopener noreferrer" dir="ltr">+966 56 632 2105</a></p></div>
     </div>
-    <div class="mx-auto mt-8 max-w-7xl border-t border-white/10 px-5 pt-5 text-center text-xs text-white/40 lg:px-8">© <span id="current-year"></span> أبو عمر. جميع الحقوق محفوظة.</div>
+    <div class="mx-auto mt-8 max-w-7xl border-t border-white/10 px-5 pt-6 text-center text-xs text-white/40 lg:px-8">© <span id="current-year"></span> أبو عمر. جميع الحقوق محفوظة.</div>
   </footer>
 
-  <a id="floating-whatsapp" href="https://wa.me/966566322105" target="_blank" rel="noopener noreferrer" class="fixed bottom-5 left-5 z-30 grid h-14 w-14 place-items-center rounded-full bg-[#25D366] text-white shadow-lg transition hover:scale-110" aria-label="تواصل عبر واتساب">
+  <a id="floating-whatsapp" href="https://wa.me/966566322105" target="_blank" rel="noopener noreferrer" class="fixed bottom-5 left-5 z-30 grid h-14 w-14 place-items-center rounded-full bg-[#25D366] text-white shadow-lg transition duration-300 hover:scale-110" aria-label="تواصل عبر واتساب">
     <svg class="h-7 w-7" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.8 11.8 0 0 0 12.13 0C5.55 0 .2 5.34.2 11.92c0 2.1.55 4.15 1.6 5.96L.1 24l6.27-1.64a11.9 11.9 0 0 0 5.75 1.47h.01c6.57 0 11.92-5.35 11.92-11.93a11.85 11.85 0 0 0-3.53-8.42ZM12.13 21.8a9.9 9.9 0 0 1-5.04-1.38l-.36-.21-3.72.98.99-3.63-.23-.37a9.85 9.85 0 0 1-1.52-5.27c0-5.46 4.45-9.9 9.9-9.9a9.84 9.84 0 0 1 7 2.9 9.84 9.84 0 0 1 2.9 7c0 5.46-4.45 9.9-9.9 9.9Zm5.43-7.42c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.48-1.75-1.66-2.05-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.38-.03-.53-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37s-1.04 1.02-1.04 2.49 1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.22 1.36.19 1.87.12.57-.08 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.13-.27-.2-.57-.35Z"/></svg>
   </a>
 
   <div id="gallery-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-walnut-950/80 p-4 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="modal-title">
-    <div class="relative max-h-[92vh] w-full max-w-3xl overflow-y-auto rounded-3xl bg-white shadow-2xl">
-      <button id="modal-close" class="absolute left-4 top-4 z-10 grid h-10 w-10 place-items-center rounded-full bg-walnut-950/75 text-xl text-white transition hover:bg-walnut-950" aria-label="إغلاق النافذة">×</button>
+    <div class="relative max-h-[92vh] w-full max-w-3xl overflow-y-auto rounded-3xl border border-gold/20 bg-cream shadow-2xl">
+      <button id="modal-close" class="absolute left-4 top-4 z-10 grid h-10 w-10 place-items-center rounded-full bg-walnut-950/80 text-xl text-white transition hover:bg-walnut-950" aria-label="إغلاق النافذة">×</button>
       <img id="modal-image" class="max-h-[55vh] w-full object-cover" src="" alt="">
-      <div class="p-6 sm:p-8"><span id="modal-wood" class="text-xs font-bold text-gold"></span><h2 id="modal-title" class="mt-2 text-2xl font-extrabold"></h2><p id="modal-description" class="mt-3 leading-8 text-walnut-600"></p><a href="https://wa.me/966566322105" id="modal-cta" target="_blank" rel="noopener noreferrer" class="mt-6 inline-flex rounded-full bg-walnut-900 px-6 py-3 text-sm font-bold text-white transition hover:bg-walnut-700">اطلب تصميماً مشابهاً</a></div>
+      <div class="p-6 sm:p-8"><span id="modal-wood" class="text-xs font-bold text-gold"></span><h2 id="modal-title" class="mt-2 font-tajawal text-2xl font-extrabold"></h2><p id="modal-description" class="mt-3 text-walnut-600"></p><a href="#تواصل" id="modal-cta" class="mt-6 inline-flex rounded-full bg-walnut-900 px-6 py-3 text-sm font-bold text-white transition hover:bg-walnut-800">اطلب عملاً مشابهاً</a></div>
     </div>
   </div>
   <script src="script.js"></script>
