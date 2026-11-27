@@ -106,7 +106,7 @@ quoteForm.addEventListener("submit", (event) => {
     `التفاصيل: ${data.get("details") || "لا توجد تفاصيل إضافية حالياً."}`
   ].join("\n");
 
-  formStatus.textContent = "تم تجهيز رسالتك. ستُفتح محادثة واتساب مباشرة مع منجرة أبو عمر؛ راجع الرسالة ثم أرسلها.";
+  formStatus.textContent = "تم تجهيز رسالتك. ستُفتح محادثة واتساب مباشرة مع أبو عمر؛ راجع الرسالة ثم أرسلها.";
   formStatus.classList.remove("hidden", "text-red-700");
   formStatus.classList.add("text-green-800");
   window.open(whatsappUrl(message), "_blank", "noopener,noreferrer");
